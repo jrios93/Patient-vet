@@ -20,7 +20,7 @@ Formulario web para registrar pacientes de una clínica veterinaria. Proyecto de
 
 ```bash
 # Clonar repositorio
-git clone https://github.com/tu-usuario/veterinaria-registro.git
+git clone https://github.com/jrios93/Patient-vet.git
 cd veterinaria-registro
 
 # Instalar dependencias
